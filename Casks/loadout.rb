@@ -1,7 +1,7 @@
 cask "loadout" do
   # Loadout's release workflow rewrites version and sha256 when a release is published.
-  version "0.5.0"
-  sha256 "ced28e6e04dc19baeb5bb45641019d27e85b217a4e42c586576177f9c15d90c6"
+  version "0.6.0"
+  sha256 "cdee1e1f62fd8142730e54f2eccce1e726c1df98f6836d6185da3fe7c1f25ffb"
 
   url "https://github.com/J-HernandezInzunza/loadout/releases/download/v#{version}/Loadout_#{version}_aarch64.dmg"
   name "Loadout"
