@@ -9,23 +9,23 @@ class Dotlens < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/J-HernandezInzunza/dotlens/releases/download/v0.1.0/dotlens-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d8237aec0016acf8e77e600cd243afa35235e2af127167f444bd5f1d00a293ba" # aarch64-apple-darwin
+      url "https://github.com/J-HernandezInzunza/dotlens/releases/download/v0.2.0/dotlens-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2785a92a071cae098b96c72cc0301320ba99c46ad7a74799782a901739dbe783" # aarch64-apple-darwin
     end
     on_intel do
-      url "https://github.com/J-HernandezInzunza/dotlens/releases/download/v0.1.0/dotlens-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "020aa5b9d9def8ee28c093c12d1d8267966ba0b5a650b2101d5b592cfb664e96" # x86_64-apple-darwin
+      url "https://github.com/J-HernandezInzunza/dotlens/releases/download/v0.2.0/dotlens-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e02cb143c1ea34713cef22cecdb40536e762f36002e54a3ea4de9e4e974e45ed" # x86_64-apple-darwin
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/J-HernandezInzunza/dotlens/releases/download/v0.1.0/dotlens-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d4c6557550aea31e8f8c01b116a097c7ff9b717e0d76a18411c7d6b5ba974b7b" # aarch64-unknown-linux-gnu
+      url "https://github.com/J-HernandezInzunza/dotlens/releases/download/v0.2.0/dotlens-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3e2df9dcc823ea4b375acb2ec2630fb6b530020758f26175bee245b05d297a0b" # aarch64-unknown-linux-gnu
     end
     on_intel do
-      url "https://github.com/J-HernandezInzunza/dotlens/releases/download/v0.1.0/dotlens-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d700cdf0918f7947f6f554385a757440f36ea9e5ccc3a0f585a45db9085e2fef" # x86_64-unknown-linux-gnu
+      url "https://github.com/J-HernandezInzunza/dotlens/releases/download/v0.2.0/dotlens-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f9874d4492a0bb89f87b09514c544f98b376f88c8c4087045b6ea3177b8e87aa" # x86_64-unknown-linux-gnu
     end
   end
 
